@@ -1156,3 +1156,46 @@ To fix this, use `chmod 0700 /mosquitto/config/passwd`.
 1761680679: New client connected from 172.20.0.1:59876 as sub-6931323d858948 (p2, c1, k60, u'aluno').
 1761680738: Saving in-memory database to /mosquitto/data//mosquitto.db.
 1761682539: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762208113: mosquitto version 2.0.22 starting
+1762208113: Config loaded from /mosquitto/config/mosquitto.conf.
+1762208113: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1762208113: Opening ipv4 listen socket on port 1883.
+1762208113: Opening websockets listen socket on port 9001.
+1762208113: mosquitto version 2.0.22 running
+1762208184: New connection from 172.18.0.4:35148 on port 1883.
+1762208184: New client connected from 172.18.0.4:35148 as noderedadb229959b95fccb (p2, c1, k60, u'aluno').
+1762208370: New connection from 172.18.0.1:38364 on port 1883.
+1762208370: Client <unknown> disconnected due to protocol error.
+1762208370: New connection from 172.18.0.1:38366 on port 1883.
+1762208371: Client <unknown> disconnected due to protocol error.
+1762208371: New connection from 172.18.0.1:38380 on port 1883.
+1762208371: Client <unknown> disconnected due to protocol error.
+1762208371: New connection from 172.18.0.1:38388 on port 1883.
+1762208371: Client <unknown> disconnected due to protocol error.
+1762208376: New connection from 172.18.0.1:38392 on port 1883.
+1762208376: Client <unknown> disconnected due to protocol error.
+1762208376: New connection from 172.18.0.1:38396 on port 1883.
+1762208467: Client <unknown> has exceeded timeout, disconnecting.
+1762209914: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762211715: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762213516: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762215317: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762217118: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762217247: Client noderedadb229959b95fccb disconnected.
+1762217248: mosquitto version 2.0.22 terminating
+1762217248: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762293355: mosquitto version 2.0.22 starting
+1762293355: Config loaded from /mosquitto/config/mosquitto.conf.
+1762293355: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1762293355: Opening ipv4 listen socket on port 1883.
+1762293355: Opening websockets listen socket on port 9001.
+1762293355: mosquitto version 2.0.22 running
+1762293364: New connection from 172.18.0.4:51860 on port 1883.
+1762293364: New client connected from 172.18.0.4:51860 as nodered7b15c1daf3167509 (p2, c1, k60, u'aluno').
+1762295156: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762296957: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762298758: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762300559: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1762302360: Saving in-memory database to /mosquitto/data//mosquitto.db.
